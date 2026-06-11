@@ -39,6 +39,14 @@ public class User {
 	}
 	
 	
+	public User(String name, String email, String password) {
+		super();
+		this.name = name;
+		this.email = email;
+		this.password = password;
+	}
+
+
 	public User(String name, String email, String password, String confirmPassword, Role userRole, double regAmount,
 			LocalDate regDate) {
 		super();
